@@ -1,0 +1,6 @@
+// 1.21.1	2026-06-01T12:39:02.046346035	Tags for minecraft:fluid mod id createaddition
+d00965e1074c6d7e90fdb88566c7dcda73408736 data/c/tags/fluid/biofuel.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/c/tags/fluid/creosote.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/c/tags/fluid/crude_oil.json
+60ea2bb37642c3e3cf32594b51c8ff31d06016e6 data/c/tags/fluid/ignites.json
+0d69a91cb088e8cace2b36282c42c6bc1de69b43 data/c/tags/fluid/plantoil.json

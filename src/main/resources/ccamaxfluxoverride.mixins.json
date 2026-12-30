@@ -3,7 +3,7 @@
   "package": "com.tldhz.ccamaxfluxoverride.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "EnergyNetworkMixin"
+    "WireTypeMixin"
   ],
   "injectors": {
     "defaultRequire": 0

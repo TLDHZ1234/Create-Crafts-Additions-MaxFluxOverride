@@ -1,0 +1,10 @@
+// 1.21.1	2026-06-01T12:43:59.20507071	createaddition's processing recipes: liquid_burning
+c34c437f97ced5a473600226bdd5e79154b6c3ba data/createaddition/recipe/liquid_burning/biodiesel.json
+cdc515bdff8e3e3caea36815cc26d407ad226c01 data/createaddition/recipe/liquid_burning/biofuel.json
+f9746d99742d92a0ae3998cf3092102752973453 data/createaddition/recipe/liquid_burning/creosote.json
+58b4564e101c0e98c5d69973a4503ca202d799f3 data/createaddition/recipe/liquid_burning/crude_oil.json
+fc3325c697a9de8acb4efdaa7d1d9261c5c94587 data/createaddition/recipe/liquid_burning/diesel.json
+76b82a31cab484684dc49b94d43f15d5f090c85f data/createaddition/recipe/liquid_burning/ethanol.json
+9a6d2fa210f29f638f033fa02bd964af3a2a1b36 data/createaddition/recipe/liquid_burning/gasoline.json
+5a54576c44d1046fb4bf3b135d851b6c47aec640 data/createaddition/recipe/liquid_burning/lava.json
+3dc97c7e0057f58723ffd656b9095f0ad0095aed data/createaddition/recipe/liquid_burning/plantoil.json

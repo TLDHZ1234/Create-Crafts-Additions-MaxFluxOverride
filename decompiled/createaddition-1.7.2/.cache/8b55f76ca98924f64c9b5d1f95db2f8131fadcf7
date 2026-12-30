@@ -1,0 +1,5 @@
+// 1.21.1	2026-09-12T12:55:47.009910989	createaddition's mechanical crafting recipes
+f018d8997e701fb71189c7b761550b5d08aeb989 data/createaddition/recipe/mechanical_crafting/alternator.json
+fd1c4177ef924ab5e4be4d758c780a53e9c90d76 data/createaddition/recipe/mechanical_crafting/electric_motor.json
+8ad477c626728e97a696d981b86356f20dbb9ab5 data/createaddition/recipe/mechanical_crafting/electric_pump.json
+25dcdb69f059542586ef9412c649804b18733083 data/createaddition/recipe/mechanical_crafting/tesla_coil.json
