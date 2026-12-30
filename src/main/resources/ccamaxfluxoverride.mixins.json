@@ -1,0 +1,11 @@
+{
+  "required": false,
+  "package": "com.tldhz.ccamaxfluxoverride.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EnergyNetworkMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

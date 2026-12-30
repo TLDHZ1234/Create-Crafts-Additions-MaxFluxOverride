@@ -1,0 +1,28 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "ccamaxfluxoverride"
+version = "1.0.0"
+displayName = "Create Crafts & Additions MaxFluxOverride"
+description = '''
+Override Create Crafts & Additions energy network max buffer via config.
+'''
+
+[[mixins]]
+config = "ccamaxfluxoverride.mixins.json"
+
+[[dependencies.ccamaxfluxoverride]]
+modId = "neoforge"
+mandatory = true
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.ccamaxfluxoverride]]
+modId = "createaddition"
+mandatory = false
+versionRange = "[1.7.2,)"
+ordering = "AFTER"
+side = "BOTH"
